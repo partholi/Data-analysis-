@@ -1,9 +1,6 @@
--- I don't know how you gonna understand this i don't even understand it after just 1 min 
+-- I don't know how you gonna understand
 -- You are in a hell of a lot problem , I tell you that
--- jocks aside if you are reviewing this that means you are a better 
--- person then i am right now good luck in your
--- journy forwar may you get a better job (or maybe you did )
--- any ways i am happy for you atleast you are better then me byee(lets meet in some other preject)
+
 
 
 CREATE DATABASE IF NOT EXISTS world_layoffs;
