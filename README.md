@@ -12,5 +12,12 @@ I am learning Data analysis and What ever project i do while learning this is al
     2- Data cleaning using excel.
     3- Data visualization with excel (Pivot table , Graphs , Filter By preference).
 
--- working on it
+3:- Learning tableau (Tableau public so can't save file locally in my pc).
+
+    1- Learned how to visualize the data .
+    2- Learned how to make bins and bar , histogram , line chart etc.
+    3- Did my own messing around and get to know how tableau work.
+    4- Project making (Better visualize the big data).0
+
+Working--
 
