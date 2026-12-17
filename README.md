@@ -19,5 +19,7 @@ I am learning Data analysis and What ever project i do while learning this is al
     3- Did my own messing around and get to know how tableau work.
     4- Project making (Better visualize the big data).0
 
-Working--
+4:- Power BI (Learning how the Power BI works).
+
+    1- working----
 
