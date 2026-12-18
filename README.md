@@ -21,5 +21,12 @@ I am learning Data analysis and What ever project i do while learning this is al
 
 4:- Power BI (Learning how the Power BI works).
 
-    1- working----
+    1- How to add big data to Power BI and work with it( How to clean the data before working with it).
+    2- What is Power Query (How does it work sum, sumx and many more).
+    3- What is Dax (How it work and how to make use of it).
+    4- How to visualize Data (histogram , Cluster chart , Card , Table , Pie chart etc).
+    5- Making dash boards (Attributes of the charts).
+    6- Making Project (includes data cleaning , visualization and repersenting the data so its easy to analyse.)
+    working ------
+    
 
