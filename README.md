@@ -27,6 +27,17 @@ I am learning Data analysis and What ever project i do while learning this is al
     4- How to visualize Data (histogram , Cluster chart , Card , Table , Pie chart etc).
     5- Making dash boards (Attributes of the charts).
     6- Making Project (includes data cleaning , visualization and repersenting the data so its easy to analyse.)
-    working ------
+
+5:- Python (Have done it before multiple time.)
+
+    1- Basics (variable , operators , data types)
+    2- Conditional statements 
+    3- Loops 
+    4- Function , modules
+    5- Web scraping(html)
+
+--Working ...........
+
+
     
 
