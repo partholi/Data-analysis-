@@ -35,7 +35,7 @@ I am learning Data analysis and What ever project i do while learning this is al
     3- Loops 
     4- Function , modules
     5- Web scraping(html)
-    6- Web scraping using (request , Beautiful Soup).
+    6- Web scraping using (request , Beautiful Soup , selenium (thinking of learning scrapy)).
  
 
 
