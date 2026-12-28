@@ -37,7 +37,12 @@ I am learning Data analysis and What ever project i do while learning this is al
     5- Web scraping(html)
     6- Web scraping using (request , Beautiful Soup , selenium (thinking of learning scrapy)).
  
+6:- Pandas
 
+    1- Reading files(csv , txt , json , xlsx )
+    2- Filtering and Ordering
+    3- Indexing , merge , join , concatenate , groupBy , Aggregation
+    
 
     
 
