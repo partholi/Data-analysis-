@@ -44,5 +44,10 @@ I am learning Data analysis and What ever project i do while learning this is al
     3- Indexing , merge , join , concatenate , groupBy , Aggregation
     
 
+7:- Data Collecting 
+
+    1- Web scraping (static pages , dynamic pages)
+    2- How to work with Api-Key 
+    3- Collecting data , Cleaning data .
     
 
